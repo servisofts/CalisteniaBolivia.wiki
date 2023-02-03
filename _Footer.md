@@ -1,9 +1,10 @@
 
 Reporte
-Corte del servidor calistenia
+Informe de estado del servidor de calistenia.
+El sistema ha sido restaurado entre las 8:50 a.m. y las 10:00 a.m.
 
-hora 08:50 am - 10:00 am
+Informe:
+Encargado de sistemas Alvaro llamó a Ruddy de Servisoft SRL.
 
-reportado
-Encargado de sistemas Alvaro
-llamo a Ruddy (Servisofts SRL)
+
+
