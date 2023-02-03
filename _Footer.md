@@ -24,21 +24,6 @@ Reporte
 Informe:
 > Encargado de sistemas Alvaro llamó a Ruddy de Servisoft SRL.
 
-
-
-Molinetes
-
-Sucursal Cristo
-
-Sucursal Cusi
-
-Sucursal Cristo
-
-Sucursal Cristo
-
-
-<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-
 SUCURSAL | TURNO | MOLINETE | LECTOR HUELLA
 -- | -- | -- | --
 CRISTO | Mañana |   |  
