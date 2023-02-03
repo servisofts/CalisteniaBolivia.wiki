@@ -1,7 +1,5 @@
 fecha 03/02/2023
 ***
-<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-
 SUCURSAL | TURNO | MOLINETE | LECTOR HUELLA
 -- | -- | -- | --
 CRISTO | Mañana | bien | bien
@@ -14,9 +12,8 @@ CUSIS | Tarde | bien | mal
 MUTUALISTA | Tarde | bien | bien
 BUSH | Tarde | mal | bien
 
-
-
-
+Nota:
+Se ha informado que hay clientes que tienen problemas para acceder al molinete con su huella digital. sucursal cusi tarde cajera mencionó que una cliente ha indicado que esto también suele ocurrir en su banco.
 
 fecha 03/02/2023
 ***
