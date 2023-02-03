@@ -1,3 +1,11 @@
+fecha 03/02/2023
+
+***
+
+
+
+
+fecha 03/02/2023
 
 Reporte
 * Informe de estado del servidor de calistenia.
