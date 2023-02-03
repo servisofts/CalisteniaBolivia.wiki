@@ -8,6 +8,10 @@ Reporte
 
 Informe:
 > Encargado de sistemas Alvaro llamó a Ruddy de Servisoft SRL.
+> Se ha informado que en la sucursal cristo, después de reiniciar la computadora, el molinete no funciona debido a que no se activa el programa correspondiente.
+
+
+
 
 SUCURSAL | TURNO | MOLINETE | LECTOR HUELLA
 -- | -- | -- | --
