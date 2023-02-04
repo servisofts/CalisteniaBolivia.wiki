@@ -1,3 +1,28 @@
+## Módulos en el sistema de Calistenia Bolivia
+
+1. Usuarios: Módulo que permite la gestión de los usuarios registrados en el sistema, incluyendo la creación y modificación de cuentas de usuario.
+
+2. Roles y permisos: Módulo que controla y asigna los permisos y funciones disponibles para cada usuario en el sistema.
+
+3. Clientes: Módulo que permite la gestión de los clientes, incluyendo la creación y modificación de perfiles de clientes, así como la gestión de sus paquetes y entrenamientos.
+
+4. Entrenamientos: Módulo que permite la gestión de los entrenamientos, incluyendo la programación, asignación de entrenadores y seguimiento de progreso.
+
+5. Cajas: Módulo que permite la gestión de las transacciones y movimientos de efectivo en las cajas de las sucursales.
+
+6. Paquetes: Módulo que permite la gestión de los paquetes de entrenamiento ofrecidos a los clientes, incluyendo la creación, modificación y asignación de paquetes.
+
+7. Bancos: Módulo que permite la gestión de las transacciones bancarias, incluyendo el registro y seguimiento de depositos y retiros.
+
+8. Sucursales: Módulo que permite la gestión de las sucursales, incluyendo la creación y modificación de información de sucursales y la gestión de los molinetes y cajas.
+
+9. Molinetes: Módulo que permite la gestión de los molinetes en las sucursales, incluyendo la creación y modificación de información de molinetes y la gestión de las entradas y salidas de los clientes.
+
+10. Inversiones: Módulo que permite la gestión de las inversiones en el negocio, incluyendo el registro y seguimiento de inversiones y ganancias.
+
+11. Finanzas: Módulo que permite la gestión de las finanzas de la empresa, incluyendo la gestión de ingresos, gastos y reportes financieros.
+
+
 # Usuario
 Para crear un usuario en el sistema de Calistenia Bolivia, se deben seguir los siguientes pasos:
 
