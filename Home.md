@@ -1,2 +1,1 @@
-Welcome to the CalisteniaBolivia wiki!
-Calistenia
+Bienvenido a la enciclopedia de Calistenia Bolivia, un sistema completo de gestión de entrenamiento deportivo. Nuestro sistema cuenta con módulos especializados para satisfacer las necesidades de todos los stakeholders, desde usuarios y clientes hasta finanzas y inversiones. Con módulos para usuarios, roles y permisos, clientes, entrenamientos, cajas, paquetes, bancos, sucursales, molinetes, inversiones y finanzas, ofrecemos una solución integral para el manejo de todas las operaciones de tu negocio deportivo. ¡Unite a nosotros en la promoción de un estilo de vida activo y saludable!
