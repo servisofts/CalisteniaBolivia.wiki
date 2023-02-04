@@ -3,8 +3,8 @@
 
 
 ## Cajero
-xxx
-xxx
+MELISA MEDINA CHAVARRIA
+VANIA CAMPOS ROJAS
 
 ## Couch
 XXX
@@ -18,5 +18,7 @@ XXX
 - Teclado <codigo> 
 
 
-## Fallas
+## Incidencias
+
+- 03/02/2023 Falla de molinete -> Reportado por vania campos
 
