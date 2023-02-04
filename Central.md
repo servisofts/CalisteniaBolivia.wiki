@@ -1,5 +1,3 @@
-# Central
-
 ## Cajero
 
 ## Couch
