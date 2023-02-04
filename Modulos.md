@@ -1,4 +1,4 @@
-## Módulos en el sistema de Calistenia Bolivia
+# Módulos en el sistema de Calistenia Bolivia
 
 1. Usuarios: Módulo que permite la gestión de los usuarios registrados en el sistema, incluyendo la creación y modificación de cuentas de usuario.
 
