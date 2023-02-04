@@ -1,2 +1,10 @@
+# Central
 
-Sucursal central
+## Cajero
+
+## Couch
+
+## Inventario
+
+## Fallas
+
