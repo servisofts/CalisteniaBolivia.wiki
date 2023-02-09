@@ -8,6 +8,8 @@ Con su fácil manejo y su interfaz intuitiva, este módulo les permitirá concen
 
 # Plan de Cuentas
 
+![image](https://user-images.githubusercontent.com/7370358/217747803-9490ef78-3f44-47cc-b298-ffa8f9b44d00.png)
+
 Un plan de cuentas es una lista de las cuentas que se utilizarán para registrar las transacciones financieras de una empresa o organización. Estas cuentas son agrupadas de manera lógica y jerarquizada para facilitar la contabilidad y el análisis financiero.
 
 Un plan de cuentas típicamente incluye cuentas para activos, pasivos, ingresos, gastos y cuentas de capital. Estas cuentas se utilizan para registrar todas las transacciones financieras de una empresa, como ingresos, gastos, compras y pagos, y ayudan a reflejar la situación financiera de la empresa en un momento dado.
