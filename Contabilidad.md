@@ -28,4 +28,6 @@ En resumen, un plan de cuentas configurable ofrece una solución más flexible y
 
 Para configurar el plan de cuentas de calistenia solo es necesario ir al plan de cuentas, seleccionar la cuenta y la opcion requerida.
 
+![image](https://user-images.githubusercontent.com/7370358/217748012-61a82449-1c59-4a97-ad4a-f8acefb259de.png)
+
 
