@@ -31,3 +31,29 @@ Para configurar el plan de cuentas de calistenia solo es necesario ir al plan de
 ![image](https://user-images.githubusercontent.com/7370358/217748012-61a82449-1c59-4a97-ad4a-f8acefb259de.png)
 
 
+# Apertura y Cierre de la Gestión Contable
+
+El proceso de apertura y cierre de la gestión contable es una parte importante y necesaria del control financiero de una empresa o organización. Aquí está una explicación de cada proceso:
+
+## Apertura de la gestión contable
+
+La apertura de la gestión contable se refiere al proceso de iniciar un nuevo período contable y preparar los registros financieros para registrar las transacciones financieras de una empresa. Esto generalmente incluye tareas como:
+
+- Verificar y actualizar el plan de cuentas
+- Establecer un saldo inicial para cada cuenta
+- Establecer una fecha de inicio para el período contable
+
+El proceso de apertura de la gestión contable es importante porque ayuda a garantizar que los registros financieros estén precisos y completos, y proporciona una base sólida para el registro y análisis de las transacciones financieras durante el período contable.
+
+# Cierre de la gestión contable
+
+El cierre de la gestión contable se refiere al proceso de finalizar un período contable y preparar los registros financieros para el próximo período contable. Esto generalmente incluye tareas como:
+
+- Realizar ajustes contables para reflejar los ingresos y gastos apropiados
+- Calcular los resultados financieros para el período contable
+- Preparar un estado de resultados y un balance
+
+El proceso de cierre de la gestión contable es importante porque ayuda a garantizar que los registros financieros estén precisos y completos, y proporciona una visión precisa de la situación financiera de una empresa o organización en un momento dado. Además, el cierre de la gestión contable es un requisito necesario para preparar las declaraciones fiscales y los informes financieros.
+
+
+
