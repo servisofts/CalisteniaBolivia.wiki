@@ -45,7 +45,7 @@ La apertura de la gestión contable se refiere al proceso de iniciar un nuevo pe
 
 El proceso de apertura de la gestión contable es importante porque ayuda a garantizar que los registros financieros estén precisos y completos, y proporciona una base sólida para el registro y análisis de las transacciones financieras durante el período contable.
 
-# Cierre de la gestión contable
+## Cierre de la gestión contable
 
 El cierre de la gestión contable se refiere al proceso de finalizar un período contable y preparar los registros financieros para el próximo período contable. Esto generalmente incluye tareas como:
 
