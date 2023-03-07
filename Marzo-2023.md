@@ -1,1 +1,1 @@
-[Cierre](Cierre de caja)
+[Cierre](Modulo-de-caja)
