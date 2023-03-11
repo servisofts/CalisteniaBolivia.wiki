@@ -35,6 +35,9 @@ Para configurar el plan de cuentas de calistenia solo es necesario ir al plan de
 
 El proceso de apertura y cierre de la gestión contable es una parte importante y necesaria del control financiero de una empresa o organización. Aquí está una explicación de cada proceso:
 
+
+![69e4c3a9-c22e-4e5a-838b-4e6c6035dde1](https://user-images.githubusercontent.com/7370358/224459812-0a56ef6d-2a5f-4993-bf8a-9a6527ecfbe6.jpg)
+
 ## Apertura de la gestión contable
 
 La apertura de la gestión contable se refiere al proceso de iniciar un nuevo período contable y preparar los registros financieros para registrar las transacciones financieras de una empresa. Esto generalmente incluye tareas como:
