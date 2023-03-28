@@ -46,3 +46,44 @@ ip vrouter "trust-vr"
     ip route 192.168.2.0/24 "tunnel1"
 exit
 ```
+
+```shell
+config
+  address-object ipv4 Remote_Private_Network
+    host-ip 10.253.253.0/24
+  exit
+  ike proposal IKE_Proposal
+    encryption aes-256
+    hash sha256
+    dh-group group14
+  exit
+  ike policy IKE_Policy
+    mode main
+    proposal IKE_Proposal
+    pre-shared-key ascii-text YOUR_PSK
+  exit
+  ike gateway IKE_Gateway
+    address 200.87.192.36
+    ike-policy IKE_Policy
+    version ikev2
+  exit
+  ipsec proposal IPSEC_Proposal
+    protocol esp
+    encryption aes-256
+    authentication sha256
+  exit
+  ipsec policy IPSEC_Policy
+    proposal IPSEC_Proposal
+    pfs disable
+  exit
+  ipsec vpn VPN_Tunnel
+    ike-gateway IKE_Gateway
+    ipsec-policy IPSEC_Policy
+    bind-interface tunnel.1
+  exit
+exit
+save config
+```
+
+Luego de que lanzaron gpt4 logre esta observacion con el.
+
