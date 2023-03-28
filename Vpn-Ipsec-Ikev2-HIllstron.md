@@ -96,3 +96,14 @@ La elección de una red privada depende de tus necesidades y de cuántos disposi
 - 192.168.0.0/16 (192.168.0.0 - 192.168.255.255)
 
 Una opción recomendada es utilizar una de las subredes dentro de estos rangos. Por ejemplo, puedes elegir una subred dentro del rango 10.0.0.0/8:
+
+Si eliges utilizar la red privada 172.16.0.0/12, esto es lo que significa:
+
+- La dirección de red es 172.16.0.0.
+- El prefijo CIDR es /12, lo que indica que los primeros 12 bits son la parte de la red y los últimos 20 bits son para direcciones de host.
+- La máscara de red (netmask) correspondiente a /12 es 255.240.0.0.
+- El rango de direcciones IP para esta red privada es desde 172.16.0.1 hasta 172.31.255.254.
+- La cantidad total de direcciones IP en este rango es 1,048,574 (2^20 - 2).
+
+Este bloque es adecuado si necesitas una gran cantidad de direcciones IP para tus dispositivos internos. Sin embargo, es posible que no necesites un rango tan amplio para tu red interna. En su lugar, podrías seleccionar una subred más pequeña dentro de este rango, como 172.16.1.0/24, que te proporcionará 254 direcciones IP utilizables (172.16.1.1 - 172.16.1.254).
+
