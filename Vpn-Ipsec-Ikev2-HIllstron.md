@@ -95,7 +95,7 @@ La elección de una red privada depende de tus necesidades y de cuántos disposi
 - 172.16.0.0/12 (172.16.0.0 - 172.31.255.255)
 - 192.168.0.0/16 (192.168.0.0 - 192.168.255.255)
 
-Una opción recomendada es utilizar una de las subredes dentro de estos rangos. Por ejemplo, puedes elegir una subred dentro del rango 10.0.0.0/8:
+Una opción recomendada es utilizar una de las subredes dentro de estos rangos.
 
 Si eliges utilizar la red privada 172.16.0.0/12, esto es lo que significa:
 
